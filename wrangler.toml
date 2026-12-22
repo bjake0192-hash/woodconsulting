@@ -7,3 +7,10 @@ pages_build_output_dir = ".vercel/output/static"
 [vars]
 NPM_FLAGS = "--legacy-peer-deps"
 NODE_VERSION = "20"
+
+# --- Enquiry form email delivery (read by src/app/api/contact/route.ts) ---
+# Set these as encrypted secrets with `wrangler pages secret put <NAME>` (do NOT commit real values):
+#   RESEND_API_KEY       API key from https://resend.com
+#   CONTACT_TO_EMAIL     The business inbox that should receive website enquiries
+#   CONTACT_FROM_EMAIL   A verified sender address on your Resend domain (e.g. "Riskwood Website <website@riskwood.co.uk>")
+# Until all three are configured the form returns a clear "not configured" message rather than faking success.

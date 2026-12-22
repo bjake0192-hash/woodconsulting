@@ -126,7 +126,7 @@ export default function AccreditationsPage() {
               Comprehensive <br className="hidden md:block" /><span className="text-accent">Accreditation</span> Services.
             </h1>
             <p className="text-sm md:text-base lg:text-lg text-muted-foreground mb-8 max-w-lg leading-relaxed">
-              Expert guidance to ensure your business wins tenders, removes the paperwork burden, and passes first time.
+              Expert guidance to help your business win tenders, remove the paperwork burden, and walk into your assessment fully prepared.
             </p>
             <div className="flex flex-col sm:flex-row items-center gap-4">
               <a href="/contact" className="kairo-button w-full sm:w-auto">
@@ -145,7 +145,7 @@ export default function AccreditationsPage() {
             className="relative w-full md:w-[110%] h-[300px] md:h-[400px] lg:h-[480px] rounded-l-[2rem] rounded-r-none md:-right-6 lg:-right-12 overflow-hidden shadow-2xl shadow-black/10"
           >
             <img 
-              src="/serviceshero.png" 
+              src="/serviceshero.webp" 
               alt="Consulting meeting regarding accreditation" 
               className="w-full h-full object-cover" 
             />
@@ -201,7 +201,7 @@ export default function AccreditationsPage() {
                 transition={{ delay: 0.2 }}
                 className="text-white/70 text-sm max-w-sm leading-relaxed mb-6"
               >
-                Our consultancy approach is built on transparency, industry expertise, and long-term partnerships. We don't just secure your certification; we remove the paperwork burden and ensure you pass first time, so you can win more tenders.
+                Our consultancy approach is built on transparency, industry expertise, and long-term partnerships. We do more than prepare you for certification &mdash; we remove the paperwork burden and get you thoroughly ready, so you can focus on winning more tenders.
               </motion.p>
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -222,8 +222,8 @@ export default function AccreditationsPage() {
             {[
               {
                 icon: ShieldCheck,
-                title: "Guaranteed Compliance",
-                desc: "Our meticulous gap analysis and internal audit processes ensure you are completely ready before the external auditor arrives. We leave nothing to chance.",
+                title: "Thorough Preparation",
+                desc: "Our meticulous gap analysis and internal audit processes make sure you are completely ready before the external auditor arrives. We leave nothing to chance.",
               },
               {
                 icon: FileCheck,

@@ -60,8 +60,8 @@ const values = [
   },
   {
     icon: Shield,
-    title: "First-Time Pass",
-    desc: "Our pre-audit checks and deep industry knowledge mean we guarantee a first-time pass on your external audits.",
+    title: "Audit Readiness",
+    desc: "Our pre-audit checks and deep industry knowledge leave you thoroughly prepared for your external audits.",
     colSpan: "md:col-span-1"
   },
   {
@@ -110,7 +110,7 @@ export default function AboutPage() {
               </span>
             </h1>
             <p className="text-sm md:text-base lg:text-lg text-muted-foreground mb-8 max-w-lg leading-relaxed">
-              We are industry veterans who grew tired of the generic, template-driven consulting model. We exist to remove the paperwork burden and ensure you pass your audits first time, so you can focus on winning tenders.
+              We are industry veterans who grew tired of the generic, template-driven consulting model. We exist to remove the paperwork burden and prepare you thoroughly for your assessments, so you can focus on winning tenders.
             </p>
           </motion.div>
           
@@ -123,7 +123,7 @@ export default function AboutPage() {
           >
             <motion.img 
               style={{ y: imageY }}
-              src="/AboutHero.png" 
+              src="/AboutHero.webp" 
               alt="Riskwood consulting team in discussion" 
               className="absolute inset-0 w-full h-[120%] object-cover" 
             />
@@ -133,8 +133,8 @@ export default function AboutPage() {
                 <CheckCircle2 className="w-6 h-6" />
               </div>
               <div>
-                <p className="text-white font-black text-xl leading-none">100%</p>
-                <p className="text-white/80 text-[10px] font-bold uppercase tracking-widest">Audit Success</p>
+                <p className="text-white font-black text-xl leading-none">End-to-End</p>
+                <p className="text-white/80 text-[10px] font-bold uppercase tracking-widest">Accreditation Support</p>
               </div>
             </div>
           </motion.div>
@@ -151,8 +151,8 @@ export default function AboutPage() {
         >
           {[
             { stat: "25+", label: "Years Trade Experience" },
-            { stat: "10+", label: "Accreditations" },
-            { stat: "5", label: "Specialist Sectors" }
+            { stat: "UK-wide", label: "Client Coverage" },
+            { stat: "7", label: "Step Process" }
           ].map((item, idx) => (
             <div key={idx} className="flex flex-col items-center justify-center text-center p-6 md:p-10 bg-white hover:bg-slate-50 transition-colors">
               <span className="text-3xl md:text-4xl lg:text-5xl font-black text-primary mb-2">{item.stat}</span>

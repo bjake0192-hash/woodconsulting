@@ -41,7 +41,7 @@ export default function CyberEssentialsPage() {
             <h2 className="text-2xl font-black tracking-kairo uppercase mb-6 text-bone">Why Cyber Essentials?</h2>
             <ul className="space-y-4">
               {[
-                "Defend against 80% of common cyber threats",
+                "Defend against around 80% of common cyber attacks",
                 "Reassure customers that you take security seriously",
                 "Required for many central government contracts",
                 "Understand your organization's security level"
