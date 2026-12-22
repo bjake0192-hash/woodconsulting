@@ -95,7 +95,7 @@ const accreditations: Accreditation[] = [
     title: "Cyber Essentials",
     shortDesc: "Cyber Defense",
     fullDesc: "A UK government-backed scheme that helps organizations protect themselves against a whole range of the most common cyber attacks, providing a clear picture of security levels.",
-    image: "/cyber essentials.png",
+    image: "/cyber-essentials.png",
     color: "text-cyan-500",
     industry: "Security",
   },
@@ -104,7 +104,7 @@ const accreditations: Accreditation[] = [
     title: "FORS",
     shortDesc: "Fleet Operator Recognition",
     fullDesc: "A voluntary accreditation scheme for fleet operators which aims to raise the level of quality within fleet operations and demonstrate best practice in safety and efficiency.",
-    image: "/fors logo.jpeg",
+    image: "/fors-logo.jpeg",
     color: "text-blue-400",
     industry: "Logistics",
   }

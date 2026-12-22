@@ -188,8 +188,8 @@ const accreditationLogos = [
   { src: "/gassafe.png", alt: "Gas Safe registered", href: "/accreditations#directory" },
   { src: "/NICEIC-logo.png", alt: "NICEIC approved contractor", href: "/accreditations#directory" },
   { src: "/Avetta-Logo.webp", alt: "Avetta member", href: "/accreditations#directory" },
-  { src: "/fors%20logo.jpeg", alt: "FORS accredited", href: "/accreditations#directory" },
-  { src: "/cyber%20essentials.png", alt: "Cyber Essentials certified", href: "/solutions/cyber-essentials" },
+  { src: "/fors-logo.jpeg", alt: "FORS accredited", href: "/accreditations#directory" },
+  { src: "/cyber-essentials.png", alt: "Cyber Essentials certified", href: "/solutions/cyber-essentials" },
   { src: "/iso9001.png", alt: "ISO 9001 certified", href: "/iso-9001-consultants" },
   { src: "/iso27001.webp", alt: "ISO 27001 certified", href: "/iso-27001-consultants" },
 ];
